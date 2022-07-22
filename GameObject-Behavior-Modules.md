@@ -1,32 +1,46 @@
 **UpdateModules**
 * _Update_
   * AISpecialPowerUpdate
+  * InitiateRepairDie
+  * SlavedUpdate
+  * BezierProjectile
+  * BuildingBehavior
+  * ClusterBombUpdate
+  * RebuildHoleBehavior
+  * DefaultProductionExit
+  * DynamicShroudClearingRangeUpdate
+  * EmotionTrackerUpdate
+  * InvalidTargetsDeathUpdate
+  * FireWeaponUpdate
+  * AutoDepositUpdate
+  * SpecialAbilityUpdate
+    * SwitchLocomotorsSpecialAbilityUpdate
 
 **UpgradeModules**
 * Upgrade
   * ArmorUpgrade
   * AttributeModifierUpgrade
+  * AudioLoopUpgrade
+  * BannerCarrierUpgrade
   * CastleUpgrade
   * CommandSetUpgrade
+  * CostModifierUpgrade
+  * DelayedUpgrade
+  * ExperienceScalarUpgrade
   * GeometryUpgrade
   * LevelUpUpgrade
   * LocomotorSetUpgrade
   * MaxHealthUpgrade
   * ModelConditionUpgrade
   * ObjectCreationUpgrade
+  * PowerUpgrade
+  * ProductionSpeedBonusUpgrade
   * RemoveUpgradeUpgrade
   * ReplaceSelfUpgrade
+  * StatusBitsUpgrade
+  * StealthUpgrade
   * SubObjectsUpgrade
   * UnpauseSpecialPowerUpgrade
-  * AudioLoopUpgrade
-  * DelayedUpgrade
-  * ProductionSpeedBonusUpgrade
-  * StatusBitsUpgrade
-  * ExperienceScalarUpgrade
-  * CostModifierUpgrade
-  * StealthUpgrade
-  * PowerUpgrade
-  * BannerCarrierUpgrade
 
 **DieModules**
 * _Die_
@@ -55,28 +69,23 @@
         * TunnelTeleportContain
     * SlaughterHordeContain
 
-**NEEDSORTINGModules**
-* InitiateRepairDie
-* AttackTargetSpecialPower
-* BeamTargetBehavior
-* SlavedUpdate
-* BezierProjectile
-* BuildingBehavior
-* ClusterBombUpdate
+**SpecialPowerModules**
+* SpecialPower
+  * AttackTargetSpecialPower
+
+**CollisionModules**
 * Collide
-* RebuildHoleBehavior
-* DefaultProductionExit
-* DynamicShroudClearingRangeUpdate
-* EmotionTrackerUpdate
-* InvalidTargetsDeathUpdate
-* FireWeaponCollide
-* FireWeaponUpdate
+  * FireWeaponCollide
+
+**Misc**
+* BeamTargetBehavior
+
+**NEEDSORTINGModules**
 * StructureToppleUpdate
 * ToppleUpdate
 * OilSpillUpdate
 * DamageFieldUpdate
 * FlammableUpdate
-* AutoDepositUpdate
 * FXListBehavior
 * GettingBuilt
 * GiveUpgradeUpdate
@@ -85,7 +94,6 @@
 * MissileUpdate
 * JumpJetSpecialPower
 * LifetimeUpdate
-* SwitchLocomotorsSpecialAbilityUpdate
 * MinefieldBehavior
 * ModelConditionSpecialAbilityUpdate
 * RandomModelCondition
@@ -119,11 +127,9 @@
 * VeterancyCrateCollide
 * SlowDeath
 * SpawnBehavior
-* SpecialAbilityUpdate
 * CurseSpecialPower
 * OCLMonitorSpecialAbilityUpdate
 * LargeGroupAudioUpdate
-* SpecialPower
 * AssignSlavesTargetObjectSpecialPower
 * HordeDispatchSpecialPower
 * SpecialPowerDispatchSpecialPower
