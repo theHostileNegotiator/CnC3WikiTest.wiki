@@ -28,14 +28,14 @@
   * BannerCarrierUpgrade
 
 **DieModules**
-* CreateObjectDie
-* CrushDie
-* RebuildHoleExposeDie
-* DestroyDie
-* RefundDie
-* InitiateRepairDie
-* UpgradeDie
-* KeepObjectDie
+* _Die_
+  * CreateObjectDie
+  * CrushDie
+  * RebuildHoleExposeDie
+  * DestroyDie
+  * RefundDie
+  * UpgradeDie
+  * KeepObjectDie
 
 **ContainModules**
 * EngineerContain
@@ -54,6 +54,7 @@
     * SlaughterHordeContain
 
 **NEEDSORTINGModules**
+* InitiateRepairDie
 * AttackTargetSpecialPower
 * BeamTargetBehavior
 * SlavedUpdate
