@@ -1,1 +1,1 @@
-Test
+[GameObject](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki/GameObject)
