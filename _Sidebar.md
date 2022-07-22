@@ -1,4 +1,4 @@
 # Wiki
-[Home](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki)
+* [Home](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki)
 ## Pages
-[Modules](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki/GameObject-Behavior-Modules)
+* [GameObject](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki/GameObject-Behavior-Modules)
