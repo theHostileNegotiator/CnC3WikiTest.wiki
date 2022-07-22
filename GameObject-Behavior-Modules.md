@@ -1,22 +1,39 @@
-**UpdateModules**
+**Update Modules**
 * _Update_
   * AISpecialPowerUpdate
-  * InitiateRepairDie
-  * SlavedUpdate
+  * AutoDepositUpdate
   * BezierProjectile
+    * MissileUpdate
   * BuildingBehavior
   * ClusterBombUpdate
-  * RebuildHoleBehavior
   * DefaultProductionExit
   * DynamicShroudClearingRangeUpdate
   * EmotionTrackerUpdate
-  * InvalidTargetsDeathUpdate
   * FireWeaponUpdate
-  * AutoDepositUpdate
+    * DamageFieldUpdate
+    * OilSpillUpdate
+  * FlammableUpdate
+  * GettingBuilt
+  * HeightDieUpdate
+  * InitiateRepairDie
+  * InvalidTargetsDeathUpdate
+  * MinefieldBehavior
+  * OCLMonitorUpdate
+  * OCLUpdate
+  * Physics
+  * RebuildHoleBehavior
+  * SlavedUpdate
   * SpecialAbilityUpdate
+    * GiveUpgradeUpdate
+    * ModelConditionSpecialAbilityUpdate
     * SwitchLocomotorsSpecialAbilityUpdate
+    * TeleportSpecialAbilityUpdate
+    * TeleportToCasterSpecialPower
+  * StrafeAreaUpdate
+  * StructureToppleUpdate
+  * ToppleUpdate
 
-**UpgradeModules**
+**Upgrade Modules**
 * Upgrade
   * ArmorUpgrade
   * AttributeModifierUpgrade
@@ -29,6 +46,7 @@
   * ExperienceScalarUpgrade
   * GeometryUpgrade
   * LevelUpUpgrade
+  * LifetimeUpdate
   * LocomotorSetUpgrade
   * MaxHealthUpgrade
   * ModelConditionUpgrade
@@ -42,22 +60,23 @@
   * SubObjectsUpgrade
   * UnpauseSpecialPowerUpgrade
 
-**DieModules**
+**Die Modules**
 * _Die_
   * CreateObjectDie
   * CrushDie
   * RebuildHoleExposeDie
   * DestroyDie
+  * FXListBehavior
   * RefundDie
   * UpgradeDie
   * KeepObjectDie
 
-**ContainModules**
+**Contain Modules**
 * _Contain_
   * EngineerContain
   * InfiltratorContain
 
-**OpenContainModules**
+**Open Contain Modules**
 * OpenContain
   * TransportContain
     * HordeTransportContain
@@ -69,44 +88,28 @@
         * TunnelTeleportContain
     * SlaughterHordeContain
 
-**SpecialPowerModules**
+**Special Power Modules**
 * SpecialPower
   * AttackTargetSpecialPower
+  * JumpJetSpecialPower
+  * OCLSpecialPower
+  * TemporaryOwnerSpecialPower
 
-**CollisionModules**
+**Collision Modules**
 * Collide
   * FireWeaponCollide
 
+**Create Modules**
+* _Create_
+  * CombinedInfoModule
+  * GrantUpgradeCreate
+  * RandomModelCondition
+
 **Misc**
 * BeamTargetBehavior
+* CompositeStructureInfoModule
 
 **NEEDSORTINGModules**
-* StructureToppleUpdate
-* ToppleUpdate
-* OilSpillUpdate
-* DamageFieldUpdate
-* FlammableUpdate
-* FXListBehavior
-* GettingBuilt
-* GiveUpgradeUpdate
-* GrantUpgradeCreate
-* HeightDieUpdate
-* MissileUpdate
-* JumpJetSpecialPower
-* LifetimeUpdate
-* MinefieldBehavior
-* ModelConditionSpecialAbilityUpdate
-* RandomModelCondition
-* StrafeAreaUpdate
-* OCLMonitorUpdate
-* TeleportSpecialAbilityUpdate
-* TeleportToCasterSpecialPower
-* OCLSpecialPower
-* TemporaryOwnerSpecialPower
-* OCLUpdate
-* Physics
-* CombinedInfoModule
-* CompositeStructureInfoModule
 * PlayerUpgradeSpecialPower
 * ProductionUpdate
 * ProductionUpdateInfo
