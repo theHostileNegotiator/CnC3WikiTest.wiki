@@ -5,4 +5,4 @@ Attributes
 Elements
 
 Behaviors
-* Behavior Modules
+* [Behavior Modules](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki/GameObject-Behavior-Modules)
