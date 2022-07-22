@@ -3,29 +3,29 @@
 
 **UpgradeModules**
 * Upgrade
-* ArmorUpgrade
-* AttributeModifierUpgrade
-* CastleUpgrade
-* CommandSetUpgrade
-* GeometryUpgrade
-* LevelUpUpgrade
-* LocomotorSetUpgrade
-* MaxHealthUpgrade
-* ModelConditionUpgrade
-* ObjectCreationUpgrade
-* RemoveUpgradeUpgrade
-* ReplaceSelfUpgrade
-* SubObjectsUpgrade
-* UnpauseSpecialPowerUpgrade
-* AudioLoopUpgrade
-* DelayedUpgrade
-* ProductionSpeedBonusUpgrade
-* StatusBitsUpgrade
-* ExperienceScalarUpgrade
-* CostModifierUpgrade
-* StealthUpgrade
-* PowerUpgrade
-* BannerCarrierUpgrade
+  * ArmorUpgrade
+  * AttributeModifierUpgrade
+  * CastleUpgrade
+  * CommandSetUpgrade
+  * GeometryUpgrade
+  * LevelUpUpgrade
+  * LocomotorSetUpgrade
+  * MaxHealthUpgrade
+  * ModelConditionUpgrade
+  * ObjectCreationUpgrade
+  * RemoveUpgradeUpgrade
+  * ReplaceSelfUpgrade
+  * SubObjectsUpgrade
+  * UnpauseSpecialPowerUpgrade
+  * AudioLoopUpgrade
+  * DelayedUpgrade
+  * ProductionSpeedBonusUpgrade
+  * StatusBitsUpgrade
+  * ExperienceScalarUpgrade
+  * CostModifierUpgrade
+  * StealthUpgrade
+  * PowerUpgrade
+  * BannerCarrierUpgrade
 
 **DieModules**
 * CreateObjectDie
