@@ -101,10 +101,6 @@
   * WallHubBehavior
   * WeaponSetUpdate
 
-**Client Update Modules**
-* _ClientUpdate_
-  * LaserUpdate
-
 **Upgrade Modules**
 * Upgrade
   * ArmorUpgrade
@@ -227,6 +223,8 @@
 * _Body_
   * InactiveBody
 * CaptureBehavior
+* _ClientUpdate_
+  * LaserUpdate
 * Damager
 * Destroy
 * DualWeaponBehavior
