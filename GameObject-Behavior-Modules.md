@@ -1,49 +1,125 @@
 **Update Modules**
 * _Update_
+  * AimWeapon
   * AISpecialPowerUpdate
+  * AttachUpdate
+    * BoobyTrapUpdate
+    * StealUnitUpdate
+  * AttributeModifierPoolUpdate
+  * AutoAbility
   * AutoDepositUpdate
   * BezierProjectile
     * MissileUpdate
+  * BridgeBuilder
   * BuildingBehavior
+  * ClickReactionBehavior
   * ClusterBombUpdate
+  * CombineSpecialPower
   * DefaultProductionExit
+  * DeletionUpdate
+  * DestroyObjectsUpdate
+  * DockUpdate
+    * SupplyCenterDockUpdate
+    * SupplyWarehouseDockUpdate
   * DynamicShroudClearingRangeUpdate
   * EmotionTrackerUpdate
+  * EMPUpdate
+  * FindCoverBehavior
   * FireWeaponUpdate
     * DamageFieldUpdate
     * OilSpillUpdate
+  * FiringTracker
   * FlammableUpdate
+  * GatherSlavesUpdate
   * GettingBuilt
   * HeightDieUpdate
+  * HitReactionBehavior
   * InitiateRepairDie
   * InvalidTargetsDeathUpdate
+  * InvisibilityUpdate
+  * LaserState
+    * SweepingLaserState
+  * LargeGroupAudioUpdate
+  * LinearDamageUpdate
   * MinefieldBehavior
+  * MonitorConditionUpdate
+  * MonitorSpecialPowerTimerUpdate
+  * _ObjectHelper_
+    * ObjectDefectionHelper
   * OCLMonitorUpdate
   * OCLUpdate
+  * PassiveAreaEffectBehavior
+  * ParkingPlaceBehavior
   * Physics
+  * PlayerPowerManager
+  * PowerUpdate
+  * ProductionUpdate
+  * QueueProductionExitUpdate
+  * RadarUpdate
   * RebuildHoleBehavior
+  * RepairUpdate
+  * RubbleRiseUpdate
+  * SetLocomotorSpeedUpdate
+  * ShieldBodyUpdate
+  * ShroudClearBehavior
   * SlavedUpdate
+  * SlowDeath
+    * ClearanceTestingSlowDeathBehavior
+    * HelicopterSlowDeath
   * SpecialAbilityUpdate
+    * ActivateModuleSpecialPower
+    * BeamSpecialAbilityUpdate
+    * CaptureSpecialAbilityUpdate
+    * CloneStoredObjectsSpecialPowerUpdate
+    * CurseSpecialPower
+    * GiveOrRestoreUpgradeSpecialPower
     * GiveUpgradeUpdate
+    * HighlightReachableTargetsSpecialAbilityUpdate
+    * LevelGrantSpecialPower
     * ModelConditionSpecialAbilityUpdate
+    * OCLMonitorSpecialAbilityUpdate
+    * RadarScanMapSpecialAbilityUpdate
+    * ReplaceObjectUpdate
+    * StoreObjectsSpecialPowerUpdate
     * SwitchLocomotorsSpecialAbilityUpdate
     * TeleportSpecialAbilityUpdate
     * TeleportToCasterSpecialPower
+    * TiberiumThiefSpecialAbilityUpdate
+    * WeaponFireSpecialAbilityUpdate
+  * StancesBehavior
   * StrafeAreaUpdate
+  * StreamState
+  * StructureCollapseUpdate
   * StructureToppleUpdate
+  * StructureUnpackUpdate
+  * TerrainResource
   * ToppleUpdate
+  * TiberiumCrystal
+  * TiberiumField
+  * SuppressionUpdate
+  * UncombineSpecialPower
+  * WallHubBehavior
+  * WeaponSetUpdate
+
+**Client Update Modules**
+* _ClientUpdate_
+  * LaserUpdate
 
 **Upgrade Modules**
 * Upgrade
   * ArmorUpgrade
+  * AttributeModifierAuraUpdate
   * AttributeModifierUpgrade
   * AudioLoopUpgrade
+  * AutoHealBehavior
   * BannerCarrierUpgrade
   * CastleUpgrade
   * CommandSetUpgrade
   * CostModifierUpgrade
   * DelayedUpgrade
   * ExperienceScalarUpgrade
+  * FireWeaponWhenDamaged
+  * FireWeaponWhenDead
   * GeometryUpgrade
   * LevelUpUpgrade
   * LifetimeUpdate
@@ -51,11 +127,16 @@
   * MaxHealthUpgrade
   * ModelConditionUpgrade
   * ObjectCreationUpgrade
+  * PlayerUpgradeSpecialPower
   * PowerUpgrade
   * ProductionSpeedBonusUpgrade
   * RemoveUpgradeUpgrade
   * ReplaceSelfUpgrade
+  * SpawnBehavior
+  * SpawnCrateUpdate
+  * SpecialPowerUpdate
   * StatusBitsUpgrade
+  * StealthDetectorUpdate
   * StealthUpgrade
   * SubObjectsUpgrade
   * UnpauseSpecialPowerUpgrade
@@ -67,12 +148,15 @@
   * RebuildHoleExposeDie
   * DestroyDie
   * FXListBehavior
+  * KeepObjectDie
   * RefundDie
   * UpgradeDie
-  * KeepObjectDie
+  * TiberiumGrowthModBehavior (Why as a Die Module?)
 
 **Contain Modules**
 * _Contain_
+  * Damage
+    * DamageStateList
   * EngineerContain
   * InfiltratorContain
 
@@ -90,142 +174,64 @@
 
 **Special Power Modules**
 * SpecialPower
+  * AssignSlavesTargetObjectSpecialPower
   * AttackTargetSpecialPower
+  * CaptureAndGiveCommandSetSpecialPower
+  * GrantUpgradeAreaOfEffectSpecialPower
+  * HordeDispatchSpecialPower
   * JumpJetSpecialPower
+  * MoveToPositionAndEvacuateSpecialPower
+  * MoveToPositionAndReplaceSelfSpecialPower
   * OCLSpecialPower
+    * CreateAndEnterObjectSpecialPower
+  * RadarFreezeSpecialPower
+  * RadarHackSpecialPower
+  * RadarJamSpecialPower
+  * RadarSpySpecialPower
+  * RecallUnitsSpecialPower
+  * RepairSpecialPower
+  * ReturnToDockSpecialPower
+  * ReturnToProducerSpecialPower
+  * SpecialPowerDispatchSpecialPower
+  * SpecialPowerTimerRefreshSpecialPower
   * TemporaryOwnerSpecialPower
 
 **Collision Modules**
 * Collide
+  * _CrateCollide_
+    * SalvageCrateCollide
+    * HealCrateCollide
+    * MoneyCrateCollide
+    * ShroudCrateCollide
+    * UnitCrateCollide
+    * VeterancyCrateCollide
   * FireWeaponCollide
+  * SquishCollide
 
 **Create Modules**
 * _Create_
   * CombinedInfoModule
+  * DistributedMoney
+  * ExperienceLevelCreate
   * GrantUpgradeCreate
+  * InheritUpgradeCreate
+  * RadarBehavior
   * RandomModelCondition
+  * SupplyCenterCreate
 
 **Misc**
+* AreaRestrictSpecialPowerBehavior
 * BeamTargetBehavior
 * CompositeStructureInfoModule
-
-**NEEDSORTINGModules**
-* PlayerUpgradeSpecialPower
-* ProductionUpdate
 * ProductionUpdateInfo
-* QueueProductionExitUpdate
-* CombineSpecialPower
-* UncombineSpecialPower
-* RadarHackSpecialPower
-* RadarJamSpecialPower
-* RadarSpySpecialPower
-* RadarFreezeSpecialPower
-* CaptureAndGiveCommandSetSpecialPower
-* GiveOrRestoreUpgradeSpecialPower
-* SalvageCrateCollide
-* HealCrateCollide
-* MoneyCrateCollide
-* ShroudCrateCollide
-* UnitCrateCollide
-* VeterancyCrateCollide
-* SlowDeath
-* SpawnBehavior
-* CurseSpecialPower
-* OCLMonitorSpecialAbilityUpdate
-* LargeGroupAudioUpdate
-* AssignSlavesTargetObjectSpecialPower
-* HordeDispatchSpecialPower
-* SpecialPowerDispatchSpecialPower
-* SpecialPowerUpdate
-* StealthDetectorUpdate
-* StructureCollapseUpdate
-* AttributeModifierAuraUpdate
-* ShieldBodyUpdate
-* TerrainResource
-* WeaponSetUpdate
-* BeamSpecialAbilityUpdate
-* CaptureSpecialAbilityUpdate
-* WeaponFireSpecialAbilityUpdate
-* TiberiumThiefSpecialAbilityUpdate
-* TiberiumField
-* TiberiumCrystal
-* TiberiumGrowthModBehavior
-* RadarBehavior
-* DockUpdate
-* RepairUpdate
-* SupplyCenterDockUpdate
-* SupplyWarehouseDockUpdate
-* AimWeapon
-* DistributedMoney
-* AutoAbility
-* FireWeaponWhenDamaged
-* FireWeaponWhenDead
-* ExperienceLevelCreate
-* InheritUpgradeCreate
-* DeletionUpdate
-* EMPUpdate
-* RadarUpdate
-* AutoHealBehavior
-* ParkingPlaceBehavior
-* LevelGrantSpecialPower
-* SquishCollide
-* InactiveBody
-* Damage
+* _Body_
+  * InactiveBody
+* CaptureBehavior
 * Damager
 * Destroy
-* DamageStateList
-* LaserUpdate
-* LaserState
-* SweepingLaserState
-* StreamState
-* ActivateModuleSpecialPower
 * DualWeaponBehavior
-* CaptureBehavior
-* StorePurchasedUpgradeBehavior
-* StoreObjectsSpecialPowerUpdate
-* CloneStoredObjectsSpecialPowerUpdate
-* RecallUnitsSpecialPower
-* ReturnToProducerSpecialPower
-* ReturnToDockSpecialPower
-* InvisibilityUpdate
-* PowerUpdate
-* SupplyCenterCreate
-* GatherSlavesUpdate
-* StancesBehavior
-* RubbleRiseUpdate
-* FiringTracker
-* SpecialPowerTimerRefreshSpecialPower
-* ObjectDefectionHelper
-* ClickReactionBehavior
-* HitReactionBehavior
-* ReplaceObjectUpdate
-* HelicopterSlowDeath
-* ClearanceTestingSlowDeathBehavior
-* AttachUpdate
-* BoobyTrapUpdate
-* StealUnitUpdate
-* SpawnCrateUpdate
-* BridgeBuilder
-* PassiveAreaEffectBehavior
-* CreateAndEnterObjectSpecialPower
-* MoveToPositionAndEvacuateSpecialPower
-* MoveToPositionAndReplaceSelfSpecialPower
-* RunOffMapBehavior
-* SuppressionUpdate
-* AttributeModifierPoolUpdate
-* WallHubBehavior
-* StructureUnpackUpdate
-* FindCoverBehavior
-* HighlightReachableTargetsSpecialAbilityUpdate
-* RepairSpecialPower
-* RadarScanMapSpecialAbilityUpdate
 * RestrictSpecialPowerBehavior
-* AreaRestrictSpecialPowerBehavior
-* MonitorConditionUpdate
-* MonitorSpecialPowerTimerUpdate
-* ShroudClearBehavior
-* LinearDamageUpdate
-* GrantUpgradeAreaOfEffectSpecialPower
-* SetLocomotorSpeedUpdate
-* DestroyObjectsUpdate
-* PlayerPowerManager
+* RunOffMapBehavior
+* StorePurchasedUpgradeBehavior
+
+**Unused**
