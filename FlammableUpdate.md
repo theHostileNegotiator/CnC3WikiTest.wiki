@@ -1,0 +1,23 @@
+Attributes
+
+| Name | Type | Default | Function |
+| --- | --- | --- | --- |
+| BurnedDelay | Time | 0s |  |
+| AflameDuration | Time | 0s | If I catch fire, I'll burn for this long... |
+| AflameDamageAmount | Integer | 0 | taking this much damage... |
+| AflameDamageDelay | Time | 0s | this often... |
+| BurningSoundName | Reference <br /> * AudioEventInfo |   |   |
+| FlameDamageLimit | Float | 20 |   |
+| FlameDamageExpiration | Time | 10s |   |
+| SetBurnedStatus | Boolean | true |   |
+| SwapModelWhenAflame | Boolean | false |   |
+| SwapModelWhenQuenched | Boolean | false |   |
+| SwapTextureWhenAflame | Boolean | false |   |
+| SwapTextureWhenQuenhed | Boolean | false |   |
+| BurnContained | Boolean | true |   |
+| RunToWater | Boolean | true |   |
+| RunToWaterDepth | Float | 0 |   |
+| RunToWaterSearchRadius | Float | 200 |   |
+| RunToWaterSearchIncrement | Float | 60 |   |
+| PanicLocomotorWhileAflame | Boolean | false |   |
+| DamageType | Enumerator <br /> * DamageType |   |   |
