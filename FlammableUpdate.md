@@ -16,8 +16,8 @@ Attributes
 | SwapModelWhenQuenched | Boolean | false |   |
 | SwapTextureWhenAflame | Boolean | false |   |
 | SwapTextureWhenQuenhed | Boolean | false |   |
-| BurnContained | Boolean | true |   |
-| RunToWater | Boolean | true |   |
+| BurnContained | Boolean | false |   |
+| RunToWater | Boolean | false |   |
 | RunToWaterDepth | Float | 0 |   |
 | RunToWaterSearchRadius | Float | 200 |   |
 | RunToWaterSearchIncrement | Float | 60 |   |
