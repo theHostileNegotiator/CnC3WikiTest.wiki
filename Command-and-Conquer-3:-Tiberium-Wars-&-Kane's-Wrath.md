@@ -1,5 +1,3 @@
-# Command and Conquer 3: Tiberium Wars & Kane's Wrath
-
 How assets work
 
 Changes from BFME II
