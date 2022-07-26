@@ -29,7 +29,7 @@
     * DamageFieldUpdate
     * OilSpillUpdate
   * FiringTracker
-  * FlammableUpdate
+  * [FlammableUpdate](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki/FlammableUpdate)
   * GatherSlavesUpdate
   * GettingBuilt
   * HeightDieUpdate
