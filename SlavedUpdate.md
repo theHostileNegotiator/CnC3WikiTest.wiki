@@ -1,6 +1,6 @@
 [Back to Behavior Modules](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki/GameObject-Behavior-Modules)
 
-Inherits Upgrade Module, so elements from that module will be used here
+Inherits Update Module, so elements from that module will be used here
 
 Attributes
 
