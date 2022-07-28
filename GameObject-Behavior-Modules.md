@@ -113,7 +113,7 @@
   * CommandSetUpgrade
   * CostModifierUpgrade
   * DelayedUpgrade
-  * ExperienceScalarUpgrade
+  * [ExperienceScalarUpgrade](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki/ExperienceScalarUpgrade)
   * FireWeaponWhenDamaged
   * FireWeaponWhenDead
   * GeometryUpgrade
