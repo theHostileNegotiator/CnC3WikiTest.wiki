@@ -4,7 +4,7 @@ Inherits Update Module, so elements from that module will be used here
 
 Attributes
 
-| Name | Type | Default | Function |
+| Name | Type | Default | Comment |
 | --- | --- | --- | --- |
 | BurnedDelay | Time | 0s |  |
 | AflameDuration | Time | 0s | If I catch fire, I'll burn for this long... |
