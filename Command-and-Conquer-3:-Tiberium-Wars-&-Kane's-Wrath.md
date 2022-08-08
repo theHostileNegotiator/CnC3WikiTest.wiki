@@ -13,5 +13,5 @@ Unofficial Kane's Wrath Mod Tools
 
 ## Asset Types
 * ArmorTemplate
-* [GameObject](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki/GameObject)
+* [GameObject](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki/CNC3-GameObject)
 * WeaponTemplate
