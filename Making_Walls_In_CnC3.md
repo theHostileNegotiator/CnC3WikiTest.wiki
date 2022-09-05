@@ -6,5 +6,5 @@
 * Need GettingBuilt Module for Wall Hub and Segments so Health is generated
 * Wall Hub LogicCommandSet needs LogicCommand Type is "DOZER_CONSTRUCT" and Options set to "OPTION_ONE"
 * UnitAbility Template can be added "BuildWallButton", linked to the WallBuild LogicCommand to expand wall
-* If Wall Hub has AIUpdate, and Wall Segments has GettingBuilt Module, game will crash upon segment deployment (Very Specific I know)
+*** If Wall Hub has AIUpdate, and Wall Segments has GettingBuilt Module, game will crash upon segment deployment (Very Specific I know)**
 * Will not deploy if source object has "COMMANDCENTER" KindOf
