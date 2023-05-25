@@ -42,6 +42,7 @@
   * LaserState
     * SweepingLaserState
   * LargeGroupAudioUpdate
+  * [LifetimeUpdate](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki/CNC3-LifetimeUpdate)
   * LinearDamageUpdate
   * MinefieldBehavior
   * MonitorConditionUpdate
@@ -120,7 +121,6 @@
   * FireWeaponWhenDead
   * GeometryUpgrade
   * LevelUpUpgrade
-  * LifetimeUpdate
   * LocomotorSetUpgrade
   * MaxHealthUpgrade
   * ModelConditionUpgrade
