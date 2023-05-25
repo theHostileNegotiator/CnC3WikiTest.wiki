@@ -126,7 +126,7 @@
   * ModelConditionUpgrade
   * ObjectCreationUpgrade
   * PlayerUpgradeSpecialPower
-  * PowerUpgrade
+  * [PowerUpgrade](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki/CNC3-PowerUpgrade)
   * ProductionSpeedBonusUpgrade
   * RemoveUpgradeUpgrade
   * ReplaceSelfUpgrade
