@@ -1,4 +1,4 @@
-[Back to Command and Conquer 3 Homepage](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki/CNC3-GameObject)
+[Back to GameObject](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki/CNC3-GameObject)
 
 **Update Modules**
 * _Update_
