@@ -1,3 +1,5 @@
+[Back to Command and Conquer 3 Homepage](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki/CNC3-GameObject)
+
 **Update Modules**
 * _Update_
   * AimWeapon
@@ -29,7 +31,7 @@
     * DamageFieldUpdate
     * OilSpillUpdate
   * FiringTracker
-  * [CNC3-FlammableUpdate](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki/FlammableUpdate)
+  * [FlammableUpdate](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki/CNC3-FlammableUpdate)
   * GatherSlavesUpdate
   * GettingBuilt
   * HeightDieUpdate
