@@ -1,4 +1,4 @@
-[Back to Behavior Modules](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki/GameObject-Behavior-Modules)
+[Back to Behavior Modules](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki/CNC3-GameObject-Behavior-Modules)
 
 Inherits Update Module, so elements from that module will be used here
 
