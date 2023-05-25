@@ -58,7 +58,7 @@
   * PowerUpdate
   * ProductionUpdate
   * QueueProductionExitUpdate
-  * [RadarUpdate](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki/CNC3-RadarUpdate)
+  * RadarUpdate
   * RebuildHoleBehavior
   * RepairUpdate
   * RubbleRiseUpdate
