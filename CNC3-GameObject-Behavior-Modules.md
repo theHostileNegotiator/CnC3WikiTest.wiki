@@ -65,7 +65,7 @@
   * SetLocomotorSpeedUpdate
   * ShieldBodyUpdate
   * ShroudClearBehavior
-  * SlavedUpdate
+  * [SlavedUpdate](https://github.com/theHostileNegotiator/CnC3WikiTest/wiki/CNC3-SlavedUpdate)
   * SlowDeath
     * ClearanceTestingSlowDeathBehavior
     * HelicopterSlowDeath
