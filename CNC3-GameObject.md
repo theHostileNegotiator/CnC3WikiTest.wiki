@@ -5,6 +5,20 @@
 What is GameObject
 
 Attributes
+| Name | Type | Default | Function |
+| --- | --- | --- | --- |
+| id | ID |  |  |
+| inhertitFrom | ID |  |  |
+| KindOf | BitFlags <br /> * KindOf |  |  |
+| Browser | StringList | 0 |  |
+| ReviveText | String |  |  |
+| RecruitText | String |  |  |
+| Description | String |  | References ID in String File |
+| TypeDescription | String |  | References ID in String File |
+| HotKey | String |  |  |
+| RadarPriority | Enumerator <br /> * RadarPriority |  |  |
+| BuildCompletion | Enumerator <br /> * BuildCompletion |  |  |
+| TransportSlotCount | Byte | 0 |  |
 
 Elements
 
